@@ -59,6 +59,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Hootsuite](https://hootsuite.com/) – Schedule and manage LinkedIn content.
 - [Buffer](https://buffer.com/) – Social media management tool with LinkedIn support.
 - [Canva for LinkedIn](https://www.canva.com/create/linkedin-posts/) – Design professional LinkedIn posts and banners.
+- [Surfolks](https://surfolks.com) – Follow up to 50 people on LinkedIn and X and read their public posts in one focused feed.
 
 ## Recruitment & Talent Solutions
 
