@@ -65,6 +65,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [LinkedIn Talent Solutions](https://business.linkedin.com/talent-solutions) – Official LinkedIn recruitment products.
 - [HireEZ](https://hireez.com/) – AI-powered recruitment tool with LinkedIn sourcing integration.
 - [PhantomBuster LinkedIn Automations](https://phantombuster.com/phantoms/linkedin) – Automate LinkedIn outreach and data scraping.
+- [ShadowLink](https://chromewebstore.google.com/detail/enpdmbpeohkfeoodakbjdjgiblgjehih?utm_source=github&utm_medium=list&utm_campaign=awesome-linkedin) – Chrome extension for job seekers that hides promoted jobs and posts and tags old and reposted jobs. Free, with an optional paid ghost-job score.
 
 ## Communities & Forums
 
