@@ -65,6 +65,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [LinkedIn Talent Solutions](https://business.linkedin.com/talent-solutions) – Official LinkedIn recruitment products.
 - [HireEZ](https://hireez.com/) – AI-powered recruitment tool with LinkedIn sourcing integration.
 - [PhantomBuster LinkedIn Automations](https://phantombuster.com/phantoms/linkedin) – Automate LinkedIn outreach and data scraping.
+- [Good to Apply — H1B Sponsor Checker](https://goodtoapply.com/h1b-sponsor-checker/) – Free Chrome and Edge extension that displays USCIS H-1B sponsorship approvals, DOL median salaries, FY2027 wage-level estimates, and "no sponsorship" flags on LinkedIn job cards (runs locally, no account).
 
 ## Communities & Forums
 
