@@ -1,41 +1,76 @@
-doc "Awesome Name" {
+doc "Awesome LinkedIn" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1021707009.svg)](https://doi.org/10.5281/zenodo.19680496) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of high-quality tools, libraries, resources, and guides for working with LinkedIn.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | This list is intended for developers, marketers, recruiters, job seekers, and content creators leveraging LinkedIn for networking, branding, recruiting, and data analysis.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [LinkedIn Developer Portal](https://developer.linkedin.com/) – Official documentation, APIs, and SDKs.
+    | - [LinkedIn Marketing Solutions](https://business.linkedin.com/marketing-solutions) – Advertising and content marketing tools.
+    | - [LinkedIn Help Center](https://www.linkedin.com/help/linkedin) – Platform guides and support.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "APIs & SDKs" {
+    | - [LinkedIn REST API](https://learn.microsoft.com/en-us/linkedin/) – Official LinkedIn API for accessing profile, connections, jobs, and more.
+    | - [LinkedIn JavaScript SDK](https://learn.microsoft.com/en-us/linkedin/shared/authentication/javascript-sdk) – Client-side integration for login and sharing.
+    | - [pyLinkedIn](https://github.com/ozgur/python-linkedin) – Python library for LinkedIn REST APIs (Unofficial).
+    | - [linkedin-api](https://github.com/tomquirk/linkedin-api) – Unofficial Python library for LinkedIn API interactions.
+    | - [linkedin-private-api](https://github.com/eilonmore/linkedin-private-api) – Node.js wrapper for LinkedIn's private API (Unofficial).
+  }
+
+  section "Development Tools" {
+    | - [Postman LinkedIn API Collection](https://www.postman.com/) – Explore LinkedIn API endpoints (user-generated collections available).
+    | - [OAuth 2.0 Tester](https://www.linkedin.com/developers/tools/oauth) – LinkedIn OAuth token generation tool.
+  }
+
+  section "Data & Analytics" {
+    | - [LinkedIn Analytics](https://www.linkedin.com/help/linkedin/answer/4499) – Official analytics dashboard for profiles, pages, and posts.
+    | - [Shield Analytics](https://shieldapp.ai/) – Analytics for personal LinkedIn accounts.
+    | - [Socialinsider LinkedIn Analytics](https://www.socialinsider.io/) – LinkedIn Page performance tracking.
+  }
+
+  section "Marketing & Growth" {
+    | - [LinkedIn Ads](https://www.linkedin.com/campaignmanager/) – Self-serve ad platform.
+    | - [Hootsuite](https://hootsuite.com/) – Schedule and manage LinkedIn content.
+    | - [Buffer](https://buffer.com/) – Social media management tool with LinkedIn support.
+    | - [Canva for LinkedIn](https://www.canva.com/create/linkedin-posts/) – Design professional LinkedIn posts and banners.
+    | - [Sofia](https://www.sofia-post.com/en) – Draft and schedule LinkedIn posts from a social media calendar.
+  }
+
+  section "Recruitment & Talent Solutions" {
+    | - [LinkedIn Talent Solutions](https://business.linkedin.com/talent-solutions) – Official LinkedIn recruitment products.
+    | - [HireEZ](https://hireez.com/) – AI-powered recruitment tool with LinkedIn sourcing integration.
+    | - [PhantomBuster LinkedIn Automations](https://phantombuster.com/phantoms/linkedin) – Automate LinkedIn outreach and data scraping.
+  }
+
+  section "Communities & Forums" {
+    | - [r/LinkedIn](https://www.reddit.com/r/LinkedIn/) – Reddit community about LinkedIn topics.
+    | - [r/LinkedInMarketing](https://www.reddit.com/r/LinkedInMarketing/) – LinkedIn marketing and content strategy discussions.
+    | - [Stack Overflow: LinkedIn API](https://stackoverflow.com/questions/tagged/linkedin) – Technical Q&A for LinkedIn APIs.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Social Media](https://github.com/brandonhimpfen/awesome-social-media)**
+    | - **[Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing)**
+    | - **[Awesome OSINT](https://github.com/brandonhimpfen/awesome-osint)**
+    | - **[Awesome Internet Freedom](https://github.com/brandonhimpfen/awesome-internet-freedom)**
   }
 
   section "Contribute" {
@@ -45,17 +80,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
